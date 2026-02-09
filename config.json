@@ -1,0 +1,124 @@
+{
+  "servers": [
+    {
+      "port": 502,
+      "bind": "0.0.0.0",
+      "stations": [
+        {
+          "unit_id": 2,
+          "period_ms": 100,
+          "variables": [
+            {
+              "type": "hr",
+              "addr": 0,
+              "len": 2000,
+              "gen": {
+                "kind": "walk_int",
+                "min": 0,
+                "max": 30000,
+                "step": 50,
+                "start": 0
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "port": 506,
+      "bind": "0.0.0.0",
+      "stations": [
+        {
+          "unit_id": 3,
+          "period_ms": 100,
+          "variables": [
+            {
+              "type": "hr",
+              "addr": 0,
+              "len": 2000,
+              "gen": {
+                "kind": "walk_int",
+                "min": 0,
+                "max": 30000,
+                "step": 50,
+                "start": 0
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "port": 509,
+      "bind": "0.0.0.0",
+      "stations": [
+        {
+          "unit_id": 4,
+          "period_ms": 100,
+          "variables": [
+            {
+              "type": "hr",
+              "addr": 0,
+              "len": 2000,
+              "gen": {
+                "kind": "walk_int",
+                "min": 0,
+                "max": 30000,
+                "step": 50,
+                "start": 0
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "port": 505,
+      "bind": "0.0.0.0",
+      "stations": [
+        {
+          "unit_id": 5,
+          "period_ms": 100,
+          "variables": [
+            {
+              "type": "hr",
+              "addr": 0,
+              "len": 2000,
+              "gen": {
+                "kind": "walk_int",
+                "min": 0,
+                "max": 30000,
+                "step": 50,
+                "start": 0
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "port": 507,
+      "bind": "0.0.0.0",
+      "stations": [
+        {
+          "unit_id": 6,
+          "period_ms": 100,
+          "variables": [
+            {
+              "type": "hr",
+              "addr": 0,
+              "len": 2000,
+              "gen": {
+                "kind": "walk_int",
+                "min": 0,
+                "max": 30000,
+                "step": 50,
+                "start": 0
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
